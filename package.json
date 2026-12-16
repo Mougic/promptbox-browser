@@ -1,0 +1,27 @@
+{
+  "name": "promptbox-browser",
+  "version": "3.3.0",
+  "description": "PromptBox（提示词盒子）浏览器扩展：Manifest V3，Chrome/Edge/Firefox，在 AI 对话页输入框旁一键填入提示词",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mougic/promptbox-browser.git"
+  },
+  "homepage": "https://github.com/Mougic/promptbox-browser#readme",
+  "bugs": {
+    "url": "https://github.com/Mougic/promptbox-browser/issues"
+  },
+  "scripts": {
+    "build": "node --experimental-strip-types scripts/build.mjs",
+    "build:ext": "node --experimental-strip-types scripts/build.mjs",
+    "package": "node --experimental-strip-types scripts/package.mjs",
+    "test": "node --experimental-strip-types --test \"tests/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "validate": "node --experimental-strip-types scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "promptbox-browser",
-  "version": "3.3.0",
+  "version": "3.3.1",
   "description": "PromptBox（提示词盒子）浏览器扩展：Manifest V3，Chrome/Edge/Firefox，在 AI 对话页输入框旁一键填入提示词",
   "type": "module",
   "license": "MIT",

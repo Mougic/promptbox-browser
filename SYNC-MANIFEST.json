@@ -1,6 +1,6 @@
 {
   "name": "promptbox-browser",
-  "version": "3.3.1",
+  "version": "3.4.0",
   "source": "Mougic/dsh-promptbox browser-extension/",
   "files": [
     {
@@ -46,6 +46,12 @@
       "bytes": 33081
     },
     {
+      "target": "core/github-sync.ts",
+      "source": "src/core/github-sync.ts",
+      "sha256": "1a9abd8dbdbf0852c9045841f10a475671c6420cb7535f537154f5d1770a3606",
+      "bytes": 6557
+    },
+    {
       "target": "core/polish.ts",
       "source": "src/core/polish.ts",
       "sha256": "c7e12165482f98cdecc6c9d5e0ea3cdc7d8f05446a1a73e8fd3f002b284bd936",
@@ -70,6 +76,24 @@
       "bytes": 46399
     },
     {
+      "target": "core/sync-client.ts",
+      "source": "src/core/sync-client.ts",
+      "sha256": "8b1abddf3fc9993363525c443b32dccff37d2ee5c3a3f9d1281ef61ee751e879",
+      "bytes": 8116
+    },
+    {
+      "target": "core/sync-prefs.ts",
+      "source": "src/core/sync-prefs.ts",
+      "sha256": "4274967f73d74da71d62dafe7a83d7d90ef1ed8dac7dd80702b1377e51ca87ae",
+      "bytes": 3924
+    },
+    {
+      "target": "core/sync.ts",
+      "source": "src/core/sync.ts",
+      "sha256": "be0b1a9577138aa58ddd8c26ab6e01ad3d54be5841fa21411a4f2c8341be7bd1",
+      "bytes": 20148
+    },
+    {
       "target": "core/transfer.ts",
       "source": "src/core/transfer.ts",
       "sha256": "f88042f85b9ad0b6d59984ef6639b4f8d3d14f93dee858587666c3f64d28cb1c",
@@ -84,26 +108,26 @@
     {
       "target": "core/version.ts",
       "source": "src/core/version.ts",
-      "sha256": "dfe88fdb2bdfcc0261b8cecd6e4a4d0c32ee25bb5c030f753fc1a980b6f9fadb",
+      "sha256": "d4e38f950f9d79b6f877bfc08ba09de91e71ccaeb9eb9e5e0cd6990161246cc1",
       "bytes": 1022
     },
     {
       "target": "dist-firefox/background.js",
       "source": "browser-extension/dist-firefox/background.js",
-      "sha256": "f7011c504602a30b7b4735bd4bd3f4dbd97848139bc0e420a9e50ffbf5a0a13a",
+      "sha256": "d026a20d59bc57808df0aa759e24d913ca38a5030f6576963c02961579e02284",
       "bytes": 91703
     },
     {
       "target": "dist-firefox/content.js",
       "source": "browser-extension/dist-firefox/content.js",
-      "sha256": "e223be711d88b85aa7d22683a080bf8c2028184341c80515400ff9e910b41333",
-      "bytes": 312167
+      "sha256": "44fb66b7be042aecc3f0a86ea1553d47515bd515a0b4d69df73cf3d16f0beab9",
+      "bytes": 346074
     },
     {
       "target": "dist-firefox/manifest.json",
       "source": "browser-extension/dist-firefox/manifest.json",
-      "sha256": "3d5ef3de3a7f328d7cfafa719258d36d4081f52d1dc8cb89166977a2d6c444fc",
-      "bytes": 1770
+      "sha256": "4200fa25f280f9fe5eaffe1982c61d1e48171f2b562c1d8131d689a4953b0e9a",
+      "bytes": 1854
     },
     {
       "target": "dist-firefox/popup.html",
@@ -114,26 +138,26 @@
     {
       "target": "dist-firefox/popup.js",
       "source": "browser-extension/dist-firefox/popup.js",
-      "sha256": "0b17561622bfb1724f0c1c3f6c60ffad4046939088b88585a7d611257468ced7",
-      "bytes": 279580
+      "sha256": "0787ca440d3fcf058bc8b24f6d0602cb49bc18df87c5e741e12dcaf5b40a9614",
+      "bytes": 313487
     },
     {
       "target": "dist/background.js",
       "source": "browser-extension/dist/background.js",
-      "sha256": "655f18b957c5c448df2bea10634e7fc69a073a1806ad823783741a16d6da7f85",
+      "sha256": "6f8ce627bf97d3830d76d4512babbf78f12a46f9a2992e80328adbba99a00d37",
       "bytes": 91702
     },
     {
       "target": "dist/content.js",
       "source": "browser-extension/dist/content.js",
-      "sha256": "a036dc74d2b7a9e1c2a6fedaaa06e778e8724ec67e00eb2637dc52dbeefc9073",
-      "bytes": 312166
+      "sha256": "eaee120982601d9c4304b278f32bf6b2cf4b49e0c8bdd93501f72a1c697d56ba",
+      "bytes": 346073
     },
     {
       "target": "dist/manifest.json",
       "source": "browser-extension/dist/manifest.json",
-      "sha256": "6b8a5116ad0d166617d38d45d042ba651a94b368c15a316c0763d28f1618c8e7",
-      "bytes": 1629
+      "sha256": "ff05d134df0bf4c5a4337e14da70615ed7274c600c14327fe0b27c5b67997be9",
+      "bytes": 1713
     },
     {
       "target": "dist/popup.html",
@@ -144,8 +168,8 @@
     {
       "target": "dist/popup.js",
       "source": "browser-extension/dist/popup.js",
-      "sha256": "8a1124bf3034319ccbc5092e8a079afd775a4d862e269434fe2314436dcab4a3",
-      "bytes": 279579
+      "sha256": "ccdceb6bf3cc74b7130bf0951f346bdd9d9c47c3fc5ad1260c204da990c9200c",
+      "bytes": 313486
     },
     {
       "target": "docs/invariants.md",
@@ -162,26 +186,26 @@
     {
       "target": "package.json",
       "source": "(generated from browser-extension/package.json)",
-      "sha256": "dec850d5285465ecc1b1ee0568a704045505f8fe8bca0b3b655ea75ebe6b4a48",
+      "sha256": "5a8a81eac6451dbfc21ce9cdc19c6ac63bf647482124f79f3aa3bc85e3288eda",
       "bytes": 1008
     },
     {
       "target": "README.en.md",
       "source": "browser-extension/README.en.md",
-      "sha256": "4aa5856a60db65276351ae6ead2c0a5c3946063e6d6cfa1a24831d808f3e13f9",
-      "bytes": 8580
+      "sha256": "99cb0f99464c8dc58c54ba8f4d3ee85149cdc18c4f66120afa37e4219d09a942",
+      "bytes": 9258
     },
     {
       "target": "README.md",
       "source": "browser-extension/README.md",
-      "sha256": "9f2d113e5ff554fae2e77ce2097ebed07519e90935bb945a85c62878c046e2ad",
-      "bytes": 9517
+      "sha256": "7daa132427f3afb2707d1ad4b9b037bb2460f9ca0079e60939991ff882e91101",
+      "bytes": 10579
     },
     {
       "target": "scripts/build.mjs",
       "source": "browser-extension/scripts/build.mjs",
-      "sha256": "8f9afd4935dc1251987ddc6814a0cc5cc5437fe4a2e29a010868c0112ee074d8",
-      "bytes": 7187
+      "sha256": "a69657fa0cf924eb60b5600355b3f06bd919ad77c7f96ec6aedd59a64e7c24fe",
+      "bytes": 7377
     },
     {
       "target": "scripts/package.mjs",
@@ -192,8 +216,8 @@
     {
       "target": "scripts/validate.mjs",
       "source": "browser-extension/scripts/validate.mjs",
-      "sha256": "3cbc8483263433bf1f13947472e2ebad3480fb0b11df42960d84ddd07462d149",
-      "bytes": 5715
+      "sha256": "18a616ef529c463f58f66f9b87a5f8dabcb8d98903f0c482c9849d34e3970ea7",
+      "bytes": 5957
     },
     {
       "target": "src/background.ts",
@@ -246,14 +270,14 @@
     {
       "target": "src/panel-view.ts",
       "source": "browser-extension/src/panel-view.ts",
-      "sha256": "d299cd725e09808179021cd7eeafb4c1d99083bc1eb23d84f15e0aef363c3ef5",
-      "bytes": 46806
+      "sha256": "798e41c0b4d83dd7397b0669783573eb07dd3b83f0afa0f4e5c77801302a0fcb",
+      "bytes": 49837
     },
     {
       "target": "src/panel.ts",
       "source": "browser-extension/src/panel.ts",
-      "sha256": "1a36c1e41f231b20f63d55cf0a1c7b10ce15e31c9d44dbf7815836349fa5f368",
-      "bytes": 88956
+      "sha256": "82dd2169976bd2d7f748737cafc6d984202eca3c073663594abeee185ed691bd",
+      "bytes": 92942
     },
     {
       "target": "src/popup.html",
@@ -324,8 +348,8 @@
     {
       "target": "tests/panel-gap.test.ts",
       "source": "browser-extension/tests/panel-gap.test.ts",
-      "sha256": "f372189d9aee0f268daaa8063bc44e05da9945398eb4f1951c8c7d65aea597c6",
-      "bytes": 5166
+      "sha256": "527e12c6a3bf252073bbc5ad632d9489225e1d54946f3a8cbcac40ac3f09e8d1",
+      "bytes": 5452
     },
     {
       "target": "tests/v33.test.ts",
